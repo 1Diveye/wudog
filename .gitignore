@@ -9,3 +9,9 @@ cool-admin-midway/node_modules/
 cool-admin-midway/dist/
 cool-admin-vue/node_modules/
 cool-admin-vue/dist/
+
+# 排除所有 node_modules 文件夹
+**/node_modules
+**/dist
+**/.DS_Store
+**/*.log
